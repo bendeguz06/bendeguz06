@@ -1,4 +1,1 @@
-## About
-
-TO BE UPDATED
----
+interested in the automation of scientific discovery

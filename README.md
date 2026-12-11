@@ -1,1 +1,1 @@
-interested in the automation of scientific discovery
+interested in the automated systems
